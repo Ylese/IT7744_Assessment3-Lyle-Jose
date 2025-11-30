@@ -1,4 +1,9 @@
-#Laravel Assessment
+#Laravel Application 
+This project uses Laravel framework as backend.
 
-## Steps
-*Install Laravel project with Composer
+##Steps
+Used Composer to install Laravel Framework
+```
+composer create-project laravel/laravel .
+```
+
